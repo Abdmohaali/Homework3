@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pokemon Team</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <h1 class="bg-dark text-white p-3">My Favorite Pokemon</h1>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pokemonInfo?favemons=Scraggy">Scraggy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pokemonInfo?favemons=Hisuian Zoroark">Hisuian Zoroark</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pokemonInfo?favemons=Annihilape">Annihilape</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pokemonInfo?favemons=Charizard">Charizard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pokemonInfo?favemons=Mr.Rime">Mr.Rime</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pokemonInfo?favemons=Escavalier">Escavalier</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <h2>
+        <%= pokemonInfo.species %>
+    </h2>
+    <img src="<%= pokemonInfo.sprite %>" alt="<%= pokemon %>">
+    <p>Pokédex #: <%= pokemonInfo.num %>
+    </p>
+    <p>Color: <%= pokemonInfo.color %>
+    </p>
+
+</body>
+
+</html>
